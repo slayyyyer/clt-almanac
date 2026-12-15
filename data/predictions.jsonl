@@ -39,3 +39,4 @@
 {"issued": "2026-12-11", "logged_at": "2026-12-12T00:31:25+00:00", "model": "ridge-logistic-v4", "pop": 0.57, "precip_in": 0.14, "target": "2026-12-11", "tmax": 52.4, "tmin": 35.9}
 {"issued": "2026-12-12", "logged_at": "2026-12-12T23:06:38+00:00", "model": "ridge-logistic-v4", "pop": 0.035, "precip_in": 0.0, "target": "2026-12-12", "tmax": 54.5, "tmin": 29.2}
 {"issued": "2026-12-13", "logged_at": "2026-12-13T22:52:20+00:00", "model": "ridge-logistic-v4", "pop": 0.216, "precip_in": 0.0, "target": "2026-12-13", "tmax": 58.9, "tmin": 35.8}
+{"issued": "2026-12-14", "logged_at": "2026-12-15T03:40:39+00:00", "model": "ridge-logistic-v4", "pop": 0.686, "precip_in": 0.11, "target": "2026-12-14", "tmax": 68.1, "tmin": 54.0}
