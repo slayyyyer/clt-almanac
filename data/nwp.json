@@ -1,9 +1,9 @@
 {
  "source": "Open-Meteo previous runs \u00b7 ecmwf_ifs025 \u00b7 day-1 lead",
- "generated_at": "2026-12-29T15:49:07+00:00",
+ "generated_at": "2026-12-30T15:11:54+00:00",
  "covered": {
   "from": "2024-06-01",
-  "to": "2026-12-29"
+  "to": "2026-12-30"
  },
  "days": {
   "2024-06-01": {
@@ -4715,6 +4715,11 @@
    "tmax": 48.9,
    "tmin": 32.5,
    "tmax_day2": 48.6
+  },
+  "2026-12-30": {
+   "tmax": 47.5,
+   "tmin": 31.4,
+   "tmax_day2": 48.2
   }
  }
 }
